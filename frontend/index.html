@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AyurSutra — Panchakarma Patient Management & Therapy Scheduling</title>
+    <meta name="description" content="Centralized software system for Ayurvedic hospitals and Panchakarma centers to manage patients, clinical assessments, physician-approved treatment plans, and therapy schedules." />
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Material Symbols Outlined -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+    <!-- Tailwind CSS with Stitch Theme Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        "darkMode": "class",
+        "theme": {
+          "extend": {
+            "colors": {
+              "on-tertiary-container": "#bb8f60",
+              "primary-fixed": "#d5e7d4",
+              "surface-container-low": "#f4f4ef",
+              "tertiary-fixed-dim": "#efbd8a",
+              "background": "#fafaf5",
+              "tertiary-fixed": "#ffdcbc",
+              "on-tertiary": "#ffffff",
+              "inverse-primary": "#b9cbb9",
+              "outline": "#747872",
+              "surface-container-highest": "#e2e3de",
+              "primary-container": "#243326",
+              "tertiary-container": "#462903",
+              "on-error-container": "#93000a",
+              "surface": "#fafaf5",
+              "secondary-container": "#c5ecc9",
+              "on-secondary-fixed": "#00210c",
+              "primary": "#0f1e12",
+              "on-surface": "#1a1c19",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "surface-container": "#eeeee9",
+              "surface-tint": "#526253",
+              "outline-variant": "#c3c8c0",
+              "primary-fixed-dim": "#b9cbb9",
+              "tertiary": "#2b1600",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fafaf5",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f1f1ec",
+              "inverse-surface": "#2f312e",
+              "on-background": "#1a1c19",
+              "on-secondary-container": "#4a6c50",
+              "on-primary-fixed": "#101f13",
+              "secondary-fixed": "#c5ecc9",
+              "secondary-fixed-dim": "#aad0ae",
+              "surface-variant": "#e2e3de",
+              "surface-container-high": "#e8e8e4",
+              "on-tertiary-fixed-variant": "#614018",
+              "on-surface-variant": "#434843",
+              "on-tertiary-fixed": "#2c1700",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#2c4e34",
+              "on-primary-container": "#8a9c8a",
+              "secondary": "#44664b",
+              "surface-dim": "#dadad6",
+              "on-primary-fixed-variant": "#3b4b3c",
+              "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "space-xl": "2.25rem",
+              "space-xs": "0.25rem",
+              "margin": "2rem",
+              "gutter-mobile": "0.75rem",
+              "space-lg": "1.5rem",
+              "space-md": "1rem",
+              "margin-mobile": "1rem",
+              "space-sm": "0.5rem",
+              "gutter": "1.25rem"
+            },
+            "fontFamily": {
+              "headline-lg-mobile": ["Outfit", "sans-serif"],
+              "body-md": ["Inter", "sans-serif"],
+              "headline-lg": ["Outfit", "sans-serif"],
+              "headline-sm": ["Outfit", "sans-serif"],
+              "body-sm": ["Inter", "sans-serif"],
+              "body-lg": ["Inter", "sans-serif"],
+              "label-md": ["Inter", "sans-serif"],
+              "headline-md": ["Outfit", "sans-serif"],
+              "headline-xl-mobile": ["Outfit", "sans-serif"],
+              "headline-xl": ["Outfit", "sans-serif"],
+              "label-sm": ["Inter", "sans-serif"],
+              "label-lg": ["Inter", "sans-serif"]
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="bg-background font-body-md text-on-surface antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

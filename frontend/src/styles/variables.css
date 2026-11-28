@@ -1,0 +1,85 @@
+/* AyurSutra Design System Variables */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Primary Palette — Sage Green */
+  --color-primary: #6B8F71;
+  --color-primary-dark: #4A6B4F;
+  --color-primary-light: #E8F0E9;
+  --color-primary-hover: #5A7D60;
+
+  /* Secondary — Warm Accent */
+  --color-secondary: #D4A574;
+  --color-secondary-light: #F5E6D3;
+  --color-secondary-dark: #B8895A;
+
+  /* Neutrals */
+  --color-bg: #FAFAF5;
+  --color-surface: #FFFFFF;
+  --color-text: #2D3436;
+  --color-text-secondary: #636E72;
+  --color-text-light: #B2BEC3;
+  --color-border: #DFE6E9;
+  --color-border-light: #F0F0EB;
+
+  /* Semantic */
+  --color-danger: #D63031;
+  --color-danger-light: #FFEAEA;
+  --color-warning: #E17055;
+  --color-warning-light: #FFF3E0;
+  --color-success: #00B894;
+  --color-success-light: #E0F8F1;
+  --color-info: #0984E3;
+  --color-info-light: #E3F2FD;
+
+  /* Sidebar */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --sidebar-bg: #2D3E30;
+  --sidebar-text: #C8D6C9;
+  --sidebar-active-bg: rgba(107, 143, 113, 0.3);
+  --sidebar-hover-bg: rgba(255, 255, 255, 0.08);
+
+  /* Topbar */
+  --topbar-height: 64px;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-base: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: 1.75rem;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Borders */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+}

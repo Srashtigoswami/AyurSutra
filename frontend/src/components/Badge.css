@@ -1,0 +1,49 @@
+.ayur-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  line-height: 1;
+  text-transform: capitalize;
+}
+
+.badge-sz-sm {
+  padding: 3px 8px;
+  font-size: var(--font-size-xs);
+}
+
+.badge-sz-md {
+  padding: 5px 12px;
+  font-size: var(--font-size-xs);
+}
+
+.badge-default {
+  background-color: var(--color-border-light);
+  color: var(--color-text-secondary);
+}
+
+.badge-primary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.badge-success {
+  background-color: var(--color-success-light);
+  color: #0b6b55;
+}
+
+.badge-warning {
+  background-color: var(--color-warning-light);
+  color: #c04928;
+}
+
+.badge-danger {
+  background-color: var(--color-danger-light);
+  color: #b71c1c;
+}
+
+.badge-info {
+  background-color: var(--color-info-light);
+  color: #0d47a1;
+}

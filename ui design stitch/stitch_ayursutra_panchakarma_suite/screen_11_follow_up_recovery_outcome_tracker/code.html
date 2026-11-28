@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-tertiary-container":"#bb8f60","primary-fixed":"#d5e7d4","surface-container-low":"#f4f4ef","tertiary-fixed-dim":"#efbd8a","background":"#fafaf5","tertiary-fixed":"#ffdcbc","on-tertiary":"#ffffff","inverse-primary":"#b9cbb9","outline":"#747872","surface-container-highest":"#e2e3de","primary-container":"#243326","tertiary-container":"#462903","on-error-container":"#93000a","surface":"#fafaf5","secondary-container":"#c5ecc9","on-secondary-fixed":"#00210c","primary":"#0f1e12","on-surface":"#1a1c19","error-container":"#ffdad6","on-error":"#ffffff","surface-container":"#eeeee9","surface-tint":"#526253","outline-variant":"#c3c8c0","primary-fixed-dim":"#b9cbb9","tertiary":"#2b1600","on-primary":"#ffffff","surface-bright":"#fafaf5","surface-container-lowest":"#ffffff","inverse-on-surface":"#f1f1ec","inverse-surface":"#2f312e","on-background":"#1a1c19","on-secondary-container":"#4a6c50","on-primary-fixed":"#101f13","secondary-fixed":"#c5ecc9","secondary-fixed-dim":"#aad0ae","surface-variant":"#e2e3de","surface-container-high":"#e8e8e4","on-tertiary-fixed-variant":"#614018","on-surface-variant":"#434843","on-tertiary-fixed":"#2c1700","error":"#ba1a1a","on-secondary-fixed-variant":"#2c4e34","on-primary-container":"#8a9c8a","secondary":"#44664b","surface-dim":"#dadad6","on-primary-fixed-variant":"#3b4b3c","on-secondary":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2.25rem","space-xs":"0.25rem","margin":"2rem","gutter-mobile":"0.75rem","space-lg":"1.5rem","space-md":"1rem","margin-mobile":"1rem","space-sm":"0.5rem","gutter":"1.25rem"},"fontFamily":{"headline-lg-mobile":["Outfit"],"body-md":["Inter"],"headline-lg":["Outfit"],"headline-sm":["Outfit"],"body-sm":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"headline-md":["Outfit"],"headline-xl-mobile":["Outfit"],"headline-xl":["Outfit"],"label-sm":["Inter"],"label-lg":["Inter"]},"fontSize":{"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.005em","fontWeight":"500"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-primary-container shadow-[0_2px_8px_rgba(36,51,38,0.12)]"><div class="w-full px-margin h-16 flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="AyurSutra Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVRgYKiYRdzq4pa-DqmLWWnKBB5Xv934-UDif0sxOk_re7IcvjgHhYwpX76dPz_O4l1DYWQTP4aexnofp_5HWb_zd_IlpmGHQD12ADygjRpuLUSscfpaHrEl-0XLBufDgSKIeYPYD_ioEuIQgprdjshY3zuwVnxHgTlhAyuT8_Gdhg73GRVNkktHJCXCYftXFbodUlj7Dh2xgYFOw8kWz-092jQFzcx0lQwFfq1Z4xMo4-BiO3eG9UkQ"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-surface font-semibold tracking-tight leading-none">AyurSutra</span><span class="font-label-sm text-label-sm text-on-tertiary-container tracking-wider uppercase mt-space-xs">Clinical Sanctuary</span></div></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-surface-container-lowest/15 text-surface font-semibold shadow-sm"><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="public-portal" href="#">Public Portal</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="patients" href="#">Patients</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="assessments" href="#">Assessments</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="treatment-plans" href="#">Treatment Plans</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="calendar" href="#">Calendar</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="therapists" href="#">Therapists</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="dispensary" href="#">Dispensary</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors" data-path="follow-up" href="#">Follow-up</a></nav></div><div class="flex items-center gap-space-md"><div class="relative hidden md:flex items-center"><div class="flex items-center bg-surface-container-lowest/10 hover:bg-surface-container-lowest/15 rounded-lg px-space-sm py-space-xs gap-space-xs cursor-pointer transition-colors"><span class="material-symbols-outlined text-on-primary-container text-[18px]">search</span><span class="font-body-sm text-body-sm text-on-primary-container">Search records...</span><span class="font-label-sm text-label-sm bg-surface-container-lowest/20 text-surface px-space-xs py-0.5 rounded ml-space-sm">⌘K</span></div></div><div class="flex items-center gap-space-xs"><button class="w-9 h-9 flex items-center justify-center rounded-lg text-on-primary-container hover:text-surface hover:bg-surface-container-lowest/10 transition-colors relative" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-on-tertiary-container"></span></button><div class="flex items-center gap-space-sm pl-space-sm"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-lg text-label-lg text-surface leading-tight">Dr. Vaidya</span><span class="font-label-sm text-label-sm text-on-tertiary-container leading-none">Physician • Admin</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5u9K9ZyvFcgBiPg2oJUahB5zuk_CVer01yaXMMrS6EP22L5VriNEiChT0wy1irNnUIrWfdRGm7_H_TjXy-RPXxH0MpZ-C6IBlkxdH3gTb-1D87k9fdK_jblLY8IGbIfUHgvuVLRR7U_IIkQHvmdZTQrtfOkkf64ER6Fq3QJYMIF6xta1soObUkbCX6rXdHSQ4k5ZTmaa2WCTa7bcSMfqQiGficwf5HpoynpWXvrLUyIzQO2yXsqQ3xQ"/></div></div></div></div><div class="w-full h-[2px] bg-on-tertiary-container/70"></div></header><main class="w-full pt-16 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Interactive Active Tab Sync -->
+<script>
+    (function() {
+      const navLinks = document.querySelectorAll('header nav a');
+      navLinks.forEach(link => {
+        if (link.getAttribute('data-path') === 'follow-up') {
+          link.classList.add('bg-surface-container-lowest/15', 'text-surface', 'font-semibold', 'shadow-sm');
+          link.classList.remove('text-on-primary-container');
+        } else {
+          link.classList.remove('bg-surface-container-lowest/15', 'text-surface', 'font-semibold', 'shadow-sm');
+        }
+      });
+    })();
+  </script>
+<!-- Clinical Workspace Wrapper -->
+<div class="w-full max-w-[1600px] mx-auto px-margin py-space-lg flex flex-col gap-space-lg">
+<!-- Top Breadcrumb & Metadata Strip -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="hover:text-primary cursor-pointer transition-colors">Clinical Sanctuary</span>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">Post-Operative &amp; Discharge</span>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-primary font-semibold">Follow-Up &amp; Recovery Outcome Studio</span>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded-full text-secondary font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          NABH Standard AYUSH-5.4 • Cohort Q4 2024
+        </div>
+<div class="flex items-center gap-space-xs text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+          EHR Tele-AYUSH Protocol Encrypted
+        </div>
+</div>
+</div>
+<!-- 1. Sub-Header & Recovery Outcomes Overview -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="relative flex flex-col xl:flex-row xl:items-end justify-between gap-space-lg">
+<div class="flex flex-col max-w-4xl">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm tracking-wide uppercase">
+              Paschat-Karma Longitudinal Analytics
+            </span>
+<span class="text-outline text-body-sm font-body-sm">•</span>
+<span class="text-on-surface-variant text-body-sm font-body-sm">Cohort Phase: Day 1 to Day 60 Post-Discharge</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-semibold tracking-tight">
+            Post-Panchakarma Follow-Up &amp; Clinical Recovery Tracker
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+            Longitudinal assessment of Agni rehabilitation, Dosha equilibrium, symptom resolution &amp; Rasayana regimens under classical Charaka &amp; Sushruta guidelines.
+          </p>
+</div>
+<!-- Quick Action Trigger Group -->
+<div class="flex items-center gap-space-sm self-start xl:self-end">
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-xl bg-surface-container hover:bg-surface-container-high text-primary font-label-lg text-label-lg transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Export AYUSH Registry</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-xl bg-primary-container text-surface hover:bg-secondary transition-all font-label-lg text-label-lg shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>New Recovery Record</span>
+</button>
+</div>
+</div>
+<!-- 4 High-Level Metric Tiles (Bento Pattern) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md mt-space-lg">
+<!-- Tile 1 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between group hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Pipeline Active</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">patient_list</span>
+</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">36</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Patients in Paschat-Karma</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>+4 discharged this week</span>
+</div>
+</div>
+<!-- Tile 2 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between group hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Symptom Relief</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-tertiary-container shadow-sm">
+<span class="material-symbols-outlined text-[20px]">ecg_heart</span>
+</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">84.6%</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Resolution Index</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs text-on-tertiary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">auto_graph</span>
+<span>VAS Pain scale baseline -7.0 pts</span>
+</div>
+</div>
+<!-- Tile 3 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between group hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Today's Consults</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">calendar_clock</span>
+</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">8</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Patient Reviews</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-primary font-semibold">3 In-Clinic</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-secondary font-semibold">5 Tele-AYUSH</span>
+</div>
+</div>
+<!-- Tile 4 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between group hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Samsarjana Diet</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg font-bold text-secondary">92%</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Phase 1-3 Adherence</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">task_alt</span>
+<span>Ushnodaka &amp; Peya Verified</span>
+</div>
+</div>
+</div>
+<!-- Filter Chips Row -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mt-space-lg pt-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded-full bg-primary-container text-surface font-label-md text-label-md shadow-sm" type="button">
+            All Follow-ups (36)
+          </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md flex items-center gap-1.5" type="button">
+<span>Due Today</span>
+<span class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container font-bold text-[11px] flex items-center justify-center">8</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md flex items-center gap-1.5" type="button">
+<span>Overdue / Missed</span>
+<span class="w-5 h-5 rounded-full bg-error-container text-on-error-container font-bold text-[11px] flex items-center justify-center">2</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" type="button">
+            Paschat-Karma Phase (Day 1-7)
+          </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" type="button">
+            Rasayana Sustained (Day 8-60)
+          </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" type="button">
+            Completed Outcomes (142)
+          </button>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>Sort by:</span>
+<select aria-label="Sort follow-up queue" class="bg-surface-container rounded-lg px-space-sm py-1 font-label-sm text-label-sm text-primary focus:outline-none focus:ring-1 focus:ring-secondary">
+<option>Severity &amp; Timeline Urgency</option>
+<option>Appointment Slot (Ascending)</option>
+<option>Dosha Disparity Score</option>
+</select>
+</div>
+</div>
+</div>
+<!-- 2. Two-Column Clinical Assessment Interface -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN (~40% width on xl: 5 cols) -->
+<div class="xl:col-span-5 flex flex-col gap-space-md">
+<!-- Search & Control Well -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Recovery Queue</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2 py-0.5 rounded">8 Scheduled Today</span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[18px]">search</span>
+<input class="w-full h-10 pl-9 pr-space-md rounded-lg bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary/40 transition-all" placeholder="Search by UHID, patient name, dosha, or therapy..." type="text" value=""/>
+</div>
+</div>
+<!-- Patient Queue Cards -->
+<div class="flex flex-col gap-space-sm">
+<!-- Active Card (Selected): Arun Menon -->
+<div class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-md cursor-pointer transition-all ring-2 ring-primary">
+<!-- Accent indicator marker -->
+<div class="absolute left-0 top-3 bottom-3 w-1.5 bg-on-tertiary-container rounded-r-full"></div>
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Portrait of Arun Menon, a 46-year-old male recovery patient with calm expression, soft natural indoor clinic lighting with earthy botanical tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_KSqwdkgGd9a4uOd__ZYvxmRjfQGQdz_UuKzYbNcvcHNMF1uJC0gkiCR3tNOArWkKQ4EgC2suJkI7SyV_mVZe_-kKakqE_I6wdwcH0TLxfPN-ppuyNwL65q39K_wDTwJygm3yLfhC3W5MJ29qMd6NPEur3VX3ZuWYBF1Fu2aXp0SEcG-FnYlk2dcxijFSHm1G6z-lBcJNnfaCO2R6KeAlWHg_t_Zr84To3ba4vbP_XsNl1OhkW-V0pA"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Arun Menon</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">46 / M</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AYS-00104 • Day 1 Post-Discharge</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                Follow-Up #1 of 3
+              </span>
+</div>
+<!-- Protocol & Condition Meta -->
+<div class="mt-space-md p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant font-medium">Classical Protocol:</span>
+<span class="text-primary font-semibold">14-Day Vata-Vyadhi Shodhana</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant font-medium">Clinical Indication:</span>
+<span class="text-on-surface font-semibold">Gridhrasi (Sciatic Radiculopathy)</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant font-medium">Therapy Matrix:</span>
+<span class="text-secondary font-medium">Kati Basti + Yoga Basti Completed</span>
+</div>
+</div>
+<!-- Time & Status Strip -->
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container">schedule</span>
+<span>Today, 11:30 AM IST</span>
+</div>
+<span class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">meeting_room</span>
+<span>In-Clinic • Consultation Suite 2</span>
+</span>
+</div>
+</div>
+<!-- Card 2: Sunitha Krishnan -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low/70 rounded-xl p-space-md shadow-sm cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of Sunitha Krishnan, a middle-aged South Asian female smiling gently, soft warm natural tones, clinical context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrn3F2iRPI7LtOzrC_DIUsLBsz7uzpoAlQAMX4wR2AvyU7hJ62sFv20U9tIH7wEoCPj0DZBMOvxC9RxsiAf9pSST4RLHG4WQncapDndqF74O1gTrVLiaNa6nZ9XDmeATGS5N_SEUDw3SekSyvSxYM-7V_B0mShXZKVxuAfeb0BokViEUSBhiyPGPU75vDE6ttx1tEYAIp5km43qYZAOckDMgkokkelh5FsZJSG_AjsWma0drAB2jriMg"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Sunitha Krishnan</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">52 / F</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AYS-00102 • Day 7 Post-Virechana</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+                Review #2
+              </span>
+</div>
+<div class="mt-space-sm text-body-sm font-body-sm text-on-surface-variant">
+              Target: <span class="text-primary font-medium">Agni Assessment &amp; Rasayana Transition</span> (Amlapitta &amp; Eczematous dermatitis resolution).
+            </div>
+<div class="mt-space-sm flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-outline">videocam</span>
+<span>Today, 01:00 PM IST (Tele-AYUSH)</span>
+</div>
+<span class="text-secondary font-label-sm text-label-sm font-medium">Pitta Pacified</span>
+</div>
+</div>
+<!-- Card 3: Venugopal Nambiar -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low/70 rounded-xl p-space-md shadow-sm cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of Venugopal Nambiar, senior gentleman with glasses, calm and healthy aura, warm minimalist clinic portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAByCdmsG7a2F8lXYzinCFeck4fFxIbZ3A11NtPV38nFNANCH-8CO6R7cDm9xk7Z1pMluVfdGEoNxJnmK_h-vMWcEV3wbNVZ-Q-VtYqeOp-7MC1wRZZ-UpZy42OCflmCukt4s3TM2nGyGaxNxRwftDTSJrexdN8WPIhgBR6JkOzWJeifmxqloo-HmBIIiPwir70z4klLNAI_rIFLtoTch6zyhVooN3pj9X-WPmIOdc83saC5WSZrrsYA"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Venugopal Nambiar</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">63 / M</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AYS-00103 • Day 14 Post-Panchakarma</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+                Maintenance
+              </span>
+</div>
+<div class="mt-space-sm text-body-sm font-body-sm text-on-surface-variant">
+              Target: <span class="text-primary font-medium">Sandhivata (Osteoarthritis) Joint Mobility</span> &amp; Guggulu taper assessment.
+            </div>
+<div class="mt-space-sm flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-outline">call</span>
+<span>Today, 03:30 PM IST (Audio Review)</span>
+</div>
+<span class="text-on-tertiary-container font-label-sm text-label-sm font-semibold">Chyavanprash Rx</span>
+</div>
+</div>
+<!-- Card 4: Deepa Varma -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low/70 rounded-xl p-space-md shadow-sm cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of Deepa Varma, serene 38-year-old female patient, subtle natural lighting, wellness aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5DxEu8g2ue5sXOotysc7PyRAaSlDrAoMtvyoHSJAs7ooOc6Ag7yA439Vr6xGzCzAK5dj7SnzdoACd0SZOpXtPVNk--CUrpHKEJuOpmgxUt11Pa6vUiu0Rc_yu5jE46CoyOL_ERH4gOJQvHBjMV0Zd6i2xv7IyYvRplscaD4LtLS0bA-H1fhuVbWvjvWipYOGhuULcwxcOl72IU3nUJBD1CZAl3dnWgQcq4oTTci75CbG9ti62K_c3qQ"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Deepa Varma</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">38 / F</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AYS-00105 • Day 3 Post-Nasya</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+                Follow-Up #1
+              </span>
+</div>
+<div class="mt-space-sm text-body-sm font-body-sm text-on-surface-variant">
+              Target: <span class="text-primary font-medium">Suryavarta (Migraine) &amp; Olfactory Response</span>.
+            </div>
+<div class="mt-space-sm flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">event</span>
+<span>Tomorrow, 10:00 AM IST</span>
+</div>
+<span class="text-secondary font-label-sm text-label-sm font-medium">Headache Free</span>
+</div>
+</div>
+<!-- Overdue Warning Card: Mathew Abraham -->
+<div class="bg-error-container/20 rounded-xl p-space-md shadow-sm transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center font-bold text-headline-sm">
+                  MA
+                </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Mathew Abraham</span>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">Overdue</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AYS-00106 • 2 Days Past Protocol Check</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-error/10 text-error font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">priority_high</span> Missed Call
+              </span>
+</div>
+<div class="mt-space-sm text-body-sm font-body-sm text-on-surface">
+<span class="text-error font-medium">Urgent Dietetic Check-in:</span> Risk of improper Samsarjana Krama transition post-Vamana. Immediate care coordinator dispatch requested.
+            </div>
+<div class="mt-space-sm flex items-center justify-between pt-space-xs">
+<button class="px-space-sm py-1 rounded bg-error text-on-error font-label-sm text-label-sm hover:opacity-95 transition-opacity flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">phone_forwarded</span>
+                Trigger Redial
+              </button>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Assigned: Nurse Lakshmi</span>
+</div>
+</div>
+</div>
+<!-- Clinical Recovery Benchmark Widget -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Panchakarma Discharge Benchmark</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">auto_graph</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+            Cumulative cohort progression across 142 completed outcomes:
+          </p>
+<div class="flex flex-col gap-space-sm">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1">
+<span class="text-primary font-medium">Agni Deepana &amp; Pachana Success</span>
+<span class="text-primary font-bold">94%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 94%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1">
+<span class="text-primary font-medium">Zero Recurrence at 90 Days</span>
+<span class="text-primary font-bold">88.2%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-on-tertiary-container rounded-full" style="width: 88.2%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Clinical Follow-Up Consultation & Outcome Studio (~60% width on xl: 7 cols) -->
+<div class="xl:col-span-7 flex flex-col gap-space-lg">
+<!-- Studio Main Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-md flex flex-col gap-space-lg">
+<!-- Header Strip -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-primary-container text-surface font-label-sm text-label-sm font-semibold">
+                  ACTIVE CONSULTATION
+                </span>
+<span class="text-outline text-body-sm font-body-sm">•</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">In-Clinic Session #1</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+                Clinical Consultation Studio — Arun Menon (AYS-00104)
+              </h2>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">stethoscope</span>
+<span>Lead Vaidya: <strong class="text-primary">Dr. Anand Vaidya, BAMS, MD (Ayur)</strong></span>
+<span class="text-outline">•</span>
+<span>Discharged: <strong>Oct 23, 2024</strong></span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="w-9 h-9 rounded-lg bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-primary transition-colors" title="Print Consultation History" type="button">
+<span class="material-symbols-outlined text-[20px]">print</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-primary transition-colors" title="Tele-AYUSH Bridge" type="button">
+<span class="material-symbols-outlined text-[20px]">video_call</span>
+</button>
+</div>
+</div>
+<!-- Section 1: Objective Symptom Resolution & Functional Score -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">speed</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                  1. Objective Symptom Resolution &amp; Functional Score
+                </span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+                85% Marked Improvement
+              </span>
+</div>
+<!-- Pain Score Comparison Visual Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center">
+<!-- Inline Radial / Gauge SVG -->
+<div class="md:col-span-4 flex flex-col items-center justify-center p-space-sm bg-surface-container-lowest rounded-xl shadow-sm">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-high" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="9"></circle>
+<circle class="text-secondary transition-all duration-1000" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="37.6" stroke-linecap="round" stroke-width="9"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">85%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Relief Index</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold mt-1">Excellent Recovery Rate</span>
+</div>
+<!-- Comparative Metric Details -->
+<div class="md:col-span-8 flex flex-col gap-space-sm">
+<!-- VAS Slider Progress -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Visual Analog Scale (VAS) Sciatic Pain Tracker:</span>
+<span class="font-bold text-primary">8.5/10 → 1.5/10</span>
+</div>
+<!-- Double Progress Indicator -->
+<div class="relative w-full h-6 bg-surface-container-high rounded-full overflow-hidden flex items-center px-1">
+<div class="absolute left-0 top-0 bottom-0 bg-primary/20 rounded-full" style="width: 85%"></div>
+<div class="absolute left-0 top-0 bottom-0 bg-secondary rounded-full" style="width: 15%"></div>
+<span class="relative z-10 text-[10px] font-bold text-surface pl-2">Current VAS: 1.5</span>
+<span class="relative z-10 ml-auto text-[10px] font-bold text-on-surface-variant pr-2">Pre-Therapy: 8.5</span>
+</div>
+<div class="flex justify-between text-label-sm font-label-sm text-outline">
+<span>Mild residual tingling</span>
+<span>Severe intractable radiculopathy</span>
+</div>
+</div>
+<!-- Functional Assessment Findings -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm grid grid-cols-2 gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Straight-Leg Raise (SLR)</span>
+<span class="font-label-lg text-label-lg font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+                      75° Bilateral (Normal)
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Baseline was 30° Left</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lumbar Flexibility &amp; Gait</span>
+<span class="font-label-lg text-label-lg font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+                      Normal Stride Restored
+                    </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Zero antalgic listing</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Classical Ayurvedic Vital & Physiological Markers -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">spa</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                2. Classical Ayurvedic Vital &amp; Physiological Markers
+              </span>
+</div>
+<!-- Agni Status Assessment (Selectable Pills) -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-semibold">
+                Agni Status Assessment (Digestive Fire):
+              </span>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs">
+<button class="py-space-xs px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-center font-label-sm text-label-sm transition-all" type="button">
+                  Manda Agni (Sluggish)
+                </button>
+<button class="py-space-xs px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-center font-label-sm text-label-sm transition-all" type="button">
+                  Tikshna Agni (Intense)
+                </button>
+<button class="py-space-xs px-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-center font-label-sm text-label-sm transition-all" type="button">
+                  Vishama Agni (Irregular)
+                </button>
+<button class="py-space-xs px-space-sm rounded-lg bg-primary text-on-primary text-center font-label-sm text-label-sm font-semibold shadow-sm flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary-container">star</span>
+                  Sama Agni (Optimal)
+                </button>
+</div>
+</div>
+<!-- Kostha & Sleep Quality Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[18px] text-secondary">water_drop</span>
+                  Kostha &amp; Bowel Evacuation Pattern
+                </div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                  Regular, soft, non-scybalous evacuation daily at sunrise (<em>Sahaja Pravritti</em>). Purisha pariksha shows no unprocessed Ama mucus.
+                </p>
+<div class="mt-1 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                    Madhyama Kostha Restored
+                  </span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[18px] text-secondary">bedtime</span>
+                  Sleep Architecture &amp; Manas Disposition
+                </div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                  Sustained 7 hours unfragmented sleep (<em>Nidra Vega</em> uninterrupted). Mental calmness with Sattva predominance; lumbar dread eradicated.
+                </p>
+<div class="mt-1 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                    Sattva Guna Predominant
+                  </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Paschat-Karma Samsarjana Krama (Dietetic Transition Phase) -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">restaurant</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                  3. Paschat-Karma Samsarjana Krama (Dietetic Phase)
+                </span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Step 4 of 6 Completed</span>
+</div>
+<!-- Current Stage Banner -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+</span>
+<div>
+<span class="font-label-md text-label-md text-primary font-bold block">
+                    Peya-Vilepi Completed → Transitioning to Yusha &amp; Mamsa Rasa
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                    Nourishing green gram soups tempered with ghee, cumin &amp; dry ginger.
+                  </span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+                Days 2–4 Protocol
+              </span>
+</div>
+<!-- Compliance Checklist -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider">
+                Prescribed Adherence Verification:
+              </span>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-xs">
+<label class="flex items-center gap-2 p-space-xs rounded bg-surface-container-lowest cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary focus:ring-0 cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Ushnodaka (Warm Boiled Water)</span>
+</label>
+<label class="flex items-center gap-2 p-space-xs rounded bg-surface-container-lowest cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary focus:ring-0 cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Avoidance of Cold/Raw Foods</span>
+</label>
+<label class="flex items-center gap-2 p-space-xs rounded bg-surface-container-lowest cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary focus:ring-0 cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Zero Direct Air-Conditioning</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Section 4: Rasayana (Rejuvenation & Nourishment) Prescription -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-on-tertiary-container text-[22px]">medication</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                  4. Rasayana (Nourishment &amp; Rejuvenation) Regimen
+                </span>
+</div>
+<button class="text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+                Modify Dosages
+              </button>
+</div>
+<!-- Prescription Cards -->
+<div class="grid grid-cols-1 gap-space-xs">
+<!-- Rx 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-label-sm text-primary">1</span>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-primary">Ashwagandha Lehyam</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">
+                      10g twice daily with warm cow's milk post-prandial • Nourishes Majja and Asthi Dhatu.
+                    </span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs self-start md:self-auto">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">60 Days Supply</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Dispensed</span>
+</div>
+</div>
+<!-- Rx 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-label-sm text-primary">2</span>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-primary">Balarishta (Fermented Arishta)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">
+                      20ml with equal lukewarm water twice daily after lunch and dinner • Neuro-muscular tonic.
+                    </span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs self-start md:self-auto">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">450ml × 2</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Dispensed</span>
+</div>
+</div>
+<!-- Rx 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-label-sm text-primary">3</span>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-primary">Sahacharadi Kashayam (Concentrated Decoction)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">
+                      15ml + 45ml lukewarm water morning empty stomach (6:30 AM) • Anti-spasmodic Vatahara.
+                    </span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs self-start md:self-auto">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">30 Days Supply</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Dispensed</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 5: Doctor's Final Outcome Notes & Follow-up Scheduling -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">draw</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                5. Lead Vaidya Clinical Notes &amp; Next Milestone
+              </span>
+</div>
+<!-- Notes Textarea -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">
+                Clinical Prognosis &amp; Panchakarma Discharge Notes:
+              </label>
+<textarea class="w-full p-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 resize-none transition-all" rows="3">Patient shows exemplary response to Kati Basti and 8-day Yoga Basti course. Lumbar paravertebral spasm resolved completely. Ambulation steady with zero radicular paresthesia. Continue Rasayana for 60 days to prevent seasonal Vata recidivism in hemanta ritu.</textarea>
+</div>
+<!-- Next Appointment Selector Strip -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-10 h-10 rounded-lg bg-surface-container-lowest text-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[24px]">event_repeat</span>
+</span>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-primary block">
+                    Schedule Next Recovery Check-In:
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                    Milestone #2: 21 Days Post-Therapy (Nov 14, 2024 at 11:30 AM)
+                  </span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<select aria-label="Select follow-up milestone schedule" class="bg-surface-container-lowest text-primary font-label-md text-label-md rounded-lg px-space-md py-2 focus:outline-none focus:ring-1 focus:ring-secondary shadow-sm">
+<option selected="">21 Days (Nov 14, 2024)</option>
+<option>30 Days (Nov 23, 2024)</option>
+<option>60 Days (Dec 23, 2024)</option>
+</select>
+<select aria-label="Select consultation modality" class="bg-surface-container-lowest text-primary font-label-md text-label-md rounded-lg px-space-md py-2 focus:outline-none focus:ring-1 focus:ring-secondary shadow-sm">
+<option selected="">In-Clinic Suite</option>
+<option>Tele-AYUSH Video</option>
+<option>Home Care Outreach</option>
+</select>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">cloud_done</span>
+<span>Auto-saved draft at 11:42 AM IST</span>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<button class="w-full sm:w-auto px-space-md py-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high text-primary font-label-lg text-label-lg transition-colors" type="button">
+                  Save Consultation Draft
+                </button>
+<button class="w-full sm:w-auto px-space-lg py-2.5 rounded-xl bg-primary-container text-surface hover:bg-secondary transition-all font-label-lg text-label-lg shadow-sm flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[20px]">signature</span>
+<span>Sign &amp; Transmit Discharge Summary</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="w-full max-w-[1600px] mx-auto px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm text-primary font-semibold">AyurSutra</span><span class="font-body-sm text-body-sm text-outline">|</span><span class="font-body-sm text-body-sm text-on-surface-variant">Classical Panchakarma Clinical Suite • NABH Healthcare Compliant</span></div><div class="flex items-center gap-space-lg"><span class="font-body-sm text-body-sm text-outline">Confidential Medical Record System</span><span class="font-label-sm text-label-sm text-secondary bg-secondary-container px-space-sm py-space-xs rounded-full font-medium">HIPAA Aligned</span></div></div></footer></body></html>
